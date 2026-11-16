@@ -87,6 +87,11 @@
         "name": "Cozumel Glass Art",
         "tagline": "galería de arte en vidrio en Cozumel, en español e inglés.",
         "detail": "catálogo de obra por artista y categoría, eventos con registro, panel de administración para la galería. Next.js, Supabase, Resend."
+      },
+      "myrnacleghorn": {
+        "name": "Myrna Cleghorn Art",
+        "tagline": "sitio de arte original de una pintora en Cozumel, en español e inglés.",
+        "detail": "catálogo de pinturas y dibujos por serie, encargos, blog y panel para que la artista edite su propio sitio. Next.js, Supabase, Resend."
       }
     },
     "visitSite": "visitar sitio",

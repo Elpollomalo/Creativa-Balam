@@ -87,6 +87,11 @@
         "name": "Cozumel Glass Art",
         "tagline": "glass art gallery in Cozumel, in English and Spanish.",
         "detail": "catalog of work by artist and category, events with sign-up, admin panel for the gallery. Next.js, Supabase, Resend."
+      },
+      "myrnacleghorn": {
+        "name": "Myrna Cleghorn Art",
+        "tagline": "original art site for a painter in Cozumel, in English and Spanish.",
+        "detail": "catalog of paintings and drawings by series, commissions, blog and an admin panel so the artist can edit her own site. Next.js, Supabase, Resend."
       }
     },
     "visitSite": "visit site",
