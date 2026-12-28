@@ -4,11 +4,11 @@ import { routing } from "./i18n/routing";
 
 const intl = createMiddleware(routing);
 
-// Las páginas de campaña solo existen en español. Sin esto, el middleware de
+// Las páginas de campaña y la política de privacidad solo existen en español. Sin esto, el middleware de
 // idiomas manda a /en/... (404) a quien tenga el navegador en inglés o la
 // cookie NEXT_LOCALE=en, y además agrega una cabecera Link con hreflang="en"
 // hacia esa misma URL inexistente. Aquí forzamos español y quitamos la cabecera.
-const SOLO_ESPANOL = ["/paginas-web-cozumel"];
+const SOLO_ESPANOL = ["/paginas-web-cozumel", "/privacidad"];
 
 function esSoloEspanol(pathname: string) {
   return SOLO_ESPANOL.some((r) => pathname === r || pathname.startsWith(`${r}/`));

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { useTranslations } from "next-intl";
 import { Logo } from "@/components/logo";
 
@@ -73,7 +74,14 @@ export function SiteFooter() {
       <div className="mx-auto max-w-6xl px-4 py-4 font-mono text-[11px] text-muted-foreground sm:px-6">
         <span>
           © {year} balam — {t("rights")}
-        </span>
+        </span>{" "}
+        {/* Link de next, no el de i18n: la página solo existe en español, sin /en. */}
+        <Link
+          href="/privacidad"
+          className="-my-2 inline-block py-2 underline underline-offset-4 transition-colors hover:text-terminal-green"
+        >
+          {t("privacy")}
+        </Link>
       </div>
     </footer>
   );

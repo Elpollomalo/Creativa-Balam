@@ -124,6 +124,7 @@
     "phone": "+52 987 112 3961",
     "email": "hola@creativabalam.com.mx",
     "rights": "todos los derechos reservados.",
+    "privacy": "política de privacidad",
     "builtWith": "construido con Next.js, en la terminal."
   },
   "notFound": {
