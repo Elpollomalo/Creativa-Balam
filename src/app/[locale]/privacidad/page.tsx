@@ -75,7 +75,9 @@ export default async function PrivacidadPage({
       <ul className={lista}>
         <li>
           <strong>Accede a:</strong> identificador, nombre y usuario del canal,
-          y permiso para subir videos y miniaturas.
+          y permiso para subir videos y miniaturas. También puede crear listas
+          de reproducción y editar los textos y la cabecera del canal, cuando su
+          dueño lo pide.
         </li>
         <li>
           <strong>Guarda:</strong> ese permiso, los datos del canal y el
