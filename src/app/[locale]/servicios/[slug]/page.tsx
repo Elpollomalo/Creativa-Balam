@@ -191,7 +191,7 @@ export default async function ServicioPage({
           <figure className="relative mx-auto w-full max-w-xl lg:max-w-none">
             <div
               aria-hidden
-              className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_center,rgba(0,255,157,0.14),transparent_65%)]"
+              className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_center,rgba(86,191,149,0.10),transparent_65%)]"
             />
             {hero.tipo === "tarjeta" ? (
               <Image
@@ -201,7 +201,7 @@ export default async function ServicioPage({
                 alt={t(`items.${slug}.heroAlt`)}
                 priority
                 sizes="(min-width: 1024px) 560px, 100vw"
-                className="w-full rounded-xl border border-terminal-green/25 shadow-[0_0_60px_-20px_rgba(0,255,157,0.45)]"
+                className="w-full rounded-xl border border-terminal-green/25 shadow-[0_20px_50px_-20px_rgba(0,0,0,0.6)]"
               />
             ) : (
               <Image
@@ -213,8 +213,8 @@ export default async function ServicioPage({
                 sizes="(min-width: 1024px) 560px, 100vw"
                 className={
                   hero.tipo === "celular"
-                    ? "mx-auto h-auto w-[62%] max-w-[300px] drop-shadow-[0_20px_50px_rgba(0,255,157,0.18)] lg:w-[58%]"
-                    : "h-auto w-full drop-shadow-[0_20px_50px_rgba(0,255,157,0.12)]"
+                    ? "mx-auto h-auto w-[62%] max-w-[300px] drop-shadow-[0_20px_50px_rgba(0,0,0,0.45)] lg:w-[58%]"
+                    : "h-auto w-full drop-shadow-[0_20px_50px_rgba(0,0,0,0.45)]"
                 }
               />
             )}
@@ -300,7 +300,7 @@ export default async function ServicioPage({
                 target="_blank"
                 rel="noopener noreferrer"
                 className={
-                  "group block overflow-hidden rounded-lg border border-border bg-card/80 glow-border transition-colors hover:border-terminal-green/50 lg:order-2" +
+                  "group block overflow-hidden rounded-lg border border-border bg-card/80 transition-colors hover:border-terminal-green/50 lg:order-2" +
                   (caso.captura.cartel ? " mx-auto w-full max-w-[340px]" : "")
                 }
               >

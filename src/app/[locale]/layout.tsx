@@ -9,7 +9,6 @@ import { routing } from "@/i18n/routing";
 import { Navbar } from "@/components/navbar";
 import { SiteFooter } from "@/components/site-footer";
 import { ChatWidget } from "@/components/chat-widget";
-import { Particles } from "@/components/particles";
 import { SiteChrome } from "@/components/site-chrome";
 import { SITE_URL, REDES_SOCIALES } from "@/lib/site";
 import "../globals.css";
@@ -147,7 +146,6 @@ export default async function LocaleLayout({
         </Script>
         <NextIntlClientProvider messages={messages}>
           <SiteChrome>
-            <Particles count={44} />
             <Navbar />
           </SiteChrome>
           <main className="flex-1 flex flex-col">{children}</main>

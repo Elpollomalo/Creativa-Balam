@@ -12,7 +12,7 @@ export function TerminalWindow({
   return (
     <div
       className={cn(
-        "rounded-lg border border-border bg-card/80 backdrop-blur-sm glow-border",
+        "rounded-lg border border-border bg-card/80 backdrop-blur-sm",
         className,
       )}
     >

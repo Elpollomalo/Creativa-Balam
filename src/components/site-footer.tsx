@@ -20,13 +20,16 @@ export function SiteFooter() {
     // tapando el "© ... todos los derechos reservados" (Carlos, 25 sep 2026,
     // captura desde el celular). pb-28 deja espacio también para la pestaña.
     <footer className="pb-28">
-      <div className="mx-auto flex max-w-6xl flex-col gap-6 px-4 py-10 sm:px-6 sm:flex-row sm:items-center sm:justify-between">
+      <div className="mx-auto max-w-6xl px-4 pt-6 sm:px-6">
+        <div className="border-t border-border" />
+      </div>
+      <div className="mx-auto flex max-w-6xl flex-col gap-6 px-4 py-10 sm:px-6 sm:flex-row sm:items-start sm:justify-between">
         <div className="space-y-2">
           <Logo />
-          <p className="font-mono text-xs text-muted-foreground">
+          <p className="font-mono text-xs text-muted-foreground sm:text-sm">
             {t("tagline")}
           </p>
-          <p className="font-mono text-xs text-muted-foreground">
+          <p className="font-mono text-xs text-muted-foreground sm:text-sm">
             {t("location")}
           </p>
         </div>
@@ -36,8 +39,8 @@ export function SiteFooter() {
             puede tocar y el margen negativo la reabsorbe en el layout. El
             teléfono y el correo eran los objetivos que Lighthouse marcaba
             como demasiado pequeños (accesibilidad 84, 1 ago 2026). */}
-        <div className="space-y-1.5 font-mono text-xs text-muted-foreground sm:text-right">
-          <p className="text-foreground/70">{t("contact")}</p>
+        <div className="space-y-1.5 font-mono text-xs text-muted-foreground sm:text-sm sm:text-right">
+          <p className="text-foreground">{t("contact")}</p>
           <a
             href={`https://wa.me/529871123961?text=${encodeURIComponent(tChat("whatsappText"))}`}
             target="_blank"
@@ -52,7 +55,7 @@ export function SiteFooter() {
           >
             {t("email")}
           </a>
-          <p className="pt-3 text-foreground/70">{t("follow")}</p>
+          <p className="pt-3 text-foreground">{t("follow")}</p>
           <div className="flex gap-1 sm:justify-end">
             {redes.map((red) => (
               <a
@@ -71,7 +74,7 @@ export function SiteFooter() {
           </div>
         </div>
       </div>
-      <div className="mx-auto max-w-6xl px-4 py-4 font-mono text-[11px] text-muted-foreground sm:px-6">
+      <div className="mx-auto max-w-6xl px-4 py-4 font-mono text-[11px] text-muted-foreground sm:px-6 sm:text-sm">
         <span>
           © {year} balam — {t("rights")}
         </span>{" "}

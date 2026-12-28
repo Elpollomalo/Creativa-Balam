@@ -427,14 +427,14 @@ export function ChatWidget() {
         )}
       >
         <span className="relative flex h-1.5 w-1.5">
-          <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-terminal-green opacity-60" />
-          <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-terminal-green" />
+          <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-terminal-bright opacity-60" />
+          <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-terminal-bright" />
         </span>
         <WhatsappIcon className="h-3.5 w-3.5 text-terminal-green" />
         whatsapp
       </a>
 
-      <div className="flex flex-1 flex-col overflow-hidden rounded-t-2xl border-x border-t border-terminal-green/25 bg-background/95 shadow-2xl backdrop-blur-md glow-border">
+      <div className="flex flex-1 flex-col overflow-hidden rounded-t-2xl border-x border-t border-terminal-green/25 bg-background/95 shadow-2xl backdrop-blur-md">
         {isExpanded && (
           <>
             <div
@@ -594,18 +594,21 @@ export function ChatWidget() {
               data-lpignore="true"
               data-1p-ignore=""
               data-form-type="other"
-              className="w-full appearance-none bg-transparent font-mono text-sm text-foreground caret-terminal-green focus:outline-none disabled:opacity-50 [&::-webkit-search-cancel-button]:hidden [&::-webkit-search-decoration]:hidden"
+              className="w-full appearance-none bg-transparent font-mono text-sm text-foreground caret-terminal-bright focus:outline-none disabled:opacity-50 [&::-webkit-search-cancel-button]:hidden [&::-webkit-search-decoration]:hidden"
             />
             {!input && !isExpanded && (
               // Minimizado: el cursor solo no dice qué es esto. El hint
               // escrito letra por letra (arriba) avisa que hay un asistente
               // ahí antes de que alguien lo abra.
+              // El tamaño se ajusta al ancho para que siempre quepa en dos
+              // renglones. El tope de 10.8px es porque algunos navegadores
+              // redondean el ancho de cada letra y a 11px brincaba a tres.
               <span
                 aria-hidden
-                className="pointer-events-none absolute left-0 right-0 top-1/2 -translate-y-1/2 font-mono text-xs leading-snug text-muted-foreground"
+                className="pointer-events-none absolute left-0 right-0 top-1/2 max-[390px]:-right-2 -translate-y-1/2 font-mono text-[clamp(10px,calc((100vw-98px)/24.8),12px)] leading-snug max-[382px]:text-[clamp(10px,calc((100vw-98px)/24.8),10.8px)] text-muted-foreground"
               >
                 {collapsedHint}
-                <span className="terminal-cursor text-terminal-green">▍</span>
+                <span className="terminal-cursor -mr-[1ch] text-terminal-green">▍</span>
               </span>
             )}
             {!input && isExpanded && (
